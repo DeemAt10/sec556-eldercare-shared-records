@@ -221,7 +221,7 @@ Expected result: **10 passing**.
 | Local blockchain on one computer | Private blockchain network run by the Ministry of Health and hospitals |
 | Test accounts as users | Real verified identities for doctors and guardians |
 | JSON files simulate the hospitals' systems | Each hospital's real system, connected using the HL7 FHIR health data standard |
-| Data is not encrypted | Records and emergency summaries are encrypted |
+| The JSON files (off-chain records) are stored as plain text | Records are encrypted in each hospital's system and sent over secure (HTTPS) connections |
 | Guardian alert shown on screen | Alert sent by SMS or mobile app |
 | One admin account | Several authorities must approve together |
 
